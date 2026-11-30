@@ -87,4 +87,15 @@ describe('mergePolls', () => {
     ];
     expect(() => mergePolls(corrupted, [], {})).toThrow(/duplicate id/i);
   });
+
+  it('skips a poll with the same agency and fieldwork start but a different end date', () => {
+    const result = mergePolls(
+      existing,
+      [poll({ agency: 'Focus', fieldworkStart: '2026-06-22', fieldworkEnd: '2026-06-30' })],
+      {},
+    );
+    expect(result.added).toHaveLength(0);
+    expect(result.rejected[0]!.reason).toContain('sk-focus-2026-06');
+    expect(result.polls).toHaveLength(2);
+  });
 });
