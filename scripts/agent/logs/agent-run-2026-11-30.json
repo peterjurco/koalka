@@ -1,0 +1,2876 @@
+{
+  "runDate": "2026-11-30",
+  "watermarks": {
+    "AKO": "2026-10-28",
+    "Focus": "2026-11-21",
+    "Ipsos": "2026-11-20",
+    "NMS": "2026-11-08"
+  },
+  "leadCount": 17,
+  "leads": [
+    {
+      "agency": "AKO",
+      "url": "https://ako.sk/wp-content/uploads/2026/10/ag.AKO_VOLEBNE-PREF-OKTOBER-2026-tlacova-sprava.pdf",
+      "discoveredBy": "site",
+      "label": "AKO's own PDF press release on voting preferences for October 2026, dated at or after the latest collected poll (2026-10-28).",
+      "outcome": "skipped",
+      "reason": "not newer than the watermark (2026-10-28 <= 2026-10-28)",
+      "extraction": {
+        "fieldworkStart": "2026-10-21",
+        "fieldworkEnd": "2026-10-28",
+        "sampleSize": 1000,
+        "results": [
+          {
+            "party": "Progresívne Slovensko",
+            "percent": 19.1
+          },
+          {
+            "party": "SMER - sociálna demokracia",
+            "percent": 16.6
+          },
+          {
+            "party": "Republika",
+            "percent": 10.4
+          },
+          {
+            "party": "HNUTIE SLOVENSKO",
+            "percent": 9.9
+          },
+          {
+            "party": "SaS (Sloboda a solidarita)",
+            "percent": 8.6
+          },
+          {
+            "party": "HLAS - sociálna demokracia",
+            "percent": 8.2
+          },
+          {
+            "party": "KDH (Kresťanskodemokratické hnutie)",
+            "percent": 7.3
+          },
+          {
+            "party": "Demokrati",
+            "percent": 5.1
+          },
+          {
+            "party": "SNS (Slovenská národná strana)",
+            "percent": 4.5
+          },
+          {
+            "party": "Magyar Szövetség - Maďarská aliancia",
+            "percent": 4.4
+          },
+          {
+            "party": "Právo na pravdu (PRAVDA)",
+            "percent": 2.9
+          },
+          {
+            "party": "SME RODINA",
+            "percent": 2.1
+          },
+          {
+            "party": "Kotlebovci - ĽSNS",
+            "percent": 0.5
+          },
+          {
+            "party": "STRANA VIDIEKA",
+            "percent": 0.4
+          }
+        ],
+        "notes": "The row \"Ostatné strany\" has no value printed for October 2026 (shown as \"-\"), only 3,3% for September 2026, so it is omitted. September 2026 column values were ignored as they belong to the previous poll."
+      },
+      "unmapped": [],
+      "grounding": [
+        {
+          "party": "Progresívne Slovensko",
+          "value": 19.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SMER - sociálna demokracia",
+          "value": 16.6,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Republika",
+          "value": 10.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HNUTIE SLOVENSKO",
+          "value": 9.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SaS (Sloboda a solidarita)",
+          "value": 8.6,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HLAS - sociálna demokracia",
+          "value": 8.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "KDH (Kresťanskodemokratické hnutie)",
+          "value": 7.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Demokrati",
+          "value": 5.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SNS (Slovenská národná strana)",
+          "value": 4.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Magyar Szövetség - Maďarská aliancia",
+          "value": 4.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Právo na pravdu (PRAVDA)",
+          "value": 2.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SME RODINA",
+          "value": 2.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Kotlebovci - ĽSNS",
+          "value": 0.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "STRANA VIDIEKA",
+          "value": 0.4,
+          "grounded": true,
+          "reason": ""
+        }
+      ],
+      "mismatches": [],
+      "pollId": null
+    },
+    {
+      "agency": "AKO",
+      "url": "https://ako.sk/wp-content/uploads/2026/08/ag.AKO_VOLEBNE-PREF-AUGUST-2026-tlacova-sprava-003.pdf",
+      "discoveredBy": "site",
+      "label": "AKO's own PDF press release on voting preferences for August 2026, a new national parliamentary poll.",
+      "outcome": "skipped",
+      "reason": "not newer than the watermark (2026-08-14 <= 2026-10-28)",
+      "extraction": {
+        "fieldworkStart": "2026-08-06",
+        "fieldworkEnd": "2026-08-14",
+        "sampleSize": 1000,
+        "results": [
+          {
+            "party": "Progresívne Slovensko",
+            "percent": 21
+          },
+          {
+            "party": "SMER - sociálna demokracia",
+            "percent": 17.7
+          },
+          {
+            "party": "Republika",
+            "percent": 9.8
+          },
+          {
+            "party": "SaS (Sloboda a solidarita)",
+            "percent": 8.8
+          },
+          {
+            "party": "HLAS - sociálna demokracia",
+            "percent": 8.8
+          },
+          {
+            "party": "KDH (Kresťanskodemokratické hnutie)",
+            "percent": 7.8
+          },
+          {
+            "party": "HNUTIE SLOVENSKO",
+            "percent": 7.7
+          },
+          {
+            "party": "SNS (Slovenská národná strana)",
+            "percent": 4.7
+          },
+          {
+            "party": "Demokrati",
+            "percent": 4.3
+          },
+          {
+            "party": "Magyar Szövetség - Maďarská aliancia",
+            "percent": 2.9
+          },
+          {
+            "party": "Právo na pravdu (PRAVDA)",
+            "percent": 2.9
+          },
+          {
+            "party": "SME RODINA",
+            "percent": 2.7
+          },
+          {
+            "party": "Konzervatívci – Kresťanská únia",
+            "percent": 0.3
+          },
+          {
+            "party": "Kotlebovci - ĽSNS",
+            "percent": 0.2
+          },
+          {
+            "party": "Pirátska strana - Slovensko",
+            "percent": 0.2
+          },
+          {
+            "party": "Strana vidieka",
+            "percent": 0.2
+          }
+        ],
+        "notes": "KSS and Spravodlivosť have no value printed in the August 2026 column (only \"-\"), so they are omitted. The August 2026 column was used; the July 2026 column is a trend column."
+      },
+      "unmapped": [
+        {
+          "party": "Konzervatívci – Kresťanská únia",
+          "percent": 0.3
+        },
+        {
+          "party": "Pirátska strana - Slovensko",
+          "percent": 0.2
+        }
+      ],
+      "grounding": [
+        {
+          "party": "Progresívne Slovensko",
+          "value": 21,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SMER - sociálna demokracia",
+          "value": 17.7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Republika",
+          "value": 9.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SaS (Sloboda a solidarita)",
+          "value": 8.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HLAS - sociálna demokracia",
+          "value": 8.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "KDH (Kresťanskodemokratické hnutie)",
+          "value": 7.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HNUTIE SLOVENSKO",
+          "value": 7.7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SNS (Slovenská národná strana)",
+          "value": 4.7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Demokrati",
+          "value": 4.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Magyar Szövetség - Maďarská aliancia",
+          "value": 2.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Právo na pravdu (PRAVDA)",
+          "value": 2.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SME RODINA",
+          "value": 2.7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Konzervatívci – Kresťanská únia",
+          "value": 0.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Kotlebovci - ĽSNS",
+          "value": 0.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Pirátska strana - Slovensko",
+          "value": 0.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Strana vidieka",
+          "value": 0.2,
+          "grounded": true,
+          "reason": ""
+        }
+      ],
+      "mismatches": [],
+      "pollId": null
+    },
+    {
+      "agency": "AKO",
+      "url": "https://ako.sk/wp-content/uploads/2026/07/ag.AKO_VOLEBNE-PREF-JUL-2026-tlacova-sprava.pdf",
+      "discoveredBy": "site",
+      "label": "AKO's own PDF press release on voting preferences for July 2026, a new national parliamentary poll.",
+      "outcome": "skipped",
+      "reason": "not newer than the watermark (2026-07-14 <= 2026-10-28)",
+      "extraction": {
+        "fieldworkStart": "2026-07-08",
+        "fieldworkEnd": "2026-07-14",
+        "sampleSize": 1000,
+        "results": [
+          {
+            "party": "Progresívne Slovensko",
+            "percent": 20.8
+          },
+          {
+            "party": "SMER - sociálna demokracia",
+            "percent": 17.3
+          },
+          {
+            "party": "Republika",
+            "percent": 9.7
+          },
+          {
+            "party": "SaS (Sloboda a solidarita)",
+            "percent": 8.8
+          },
+          {
+            "party": "HLAS - sociálna demokracia",
+            "percent": 8.5
+          },
+          {
+            "party": "HNUTIE SLOVENSKO",
+            "percent": 8
+          },
+          {
+            "party": "KDH (Kresťanskodemokratické hnutie)",
+            "percent": 7.7
+          },
+          {
+            "party": "Demokrati",
+            "percent": 5.8
+          },
+          {
+            "party": "SNS (Slovenská národná strana)",
+            "percent": 4.8
+          },
+          {
+            "party": "Magyar Szövetség - Maďarská aliancia",
+            "percent": 2.8
+          },
+          {
+            "party": "Právo na pravdu (PRAVDA)",
+            "percent": 2.8
+          },
+          {
+            "party": "SME RODINA",
+            "percent": 2.2
+          },
+          {
+            "party": "Strana vidieka",
+            "percent": 0.3
+          },
+          {
+            "party": "Komunistická strana Slovenska (KSS)",
+            "percent": 0.2
+          },
+          {
+            "party": "Kotlebovci - ĽSNS",
+            "percent": 0.2
+          },
+          {
+            "party": "Spravodlivosť",
+            "percent": 0.1
+          }
+        ],
+        "notes": ""
+      },
+      "unmapped": [
+        {
+          "party": "Komunistická strana Slovenska (KSS)",
+          "percent": 0.2
+        },
+        {
+          "party": "Spravodlivosť",
+          "percent": 0.1
+        }
+      ],
+      "grounding": [
+        {
+          "party": "Progresívne Slovensko",
+          "value": 20.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SMER - sociálna demokracia",
+          "value": 17.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Republika",
+          "value": 9.7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SaS (Sloboda a solidarita)",
+          "value": 8.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HLAS - sociálna demokracia",
+          "value": 8.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HNUTIE SLOVENSKO",
+          "value": 8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "KDH (Kresťanskodemokratické hnutie)",
+          "value": 7.7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Demokrati",
+          "value": 5.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SNS (Slovenská národná strana)",
+          "value": 4.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Magyar Szövetség - Maďarská aliancia",
+          "value": 2.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Právo na pravdu (PRAVDA)",
+          "value": 2.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SME RODINA",
+          "value": 2.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Strana vidieka",
+          "value": 0.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Komunistická strana Slovenska (KSS)",
+          "value": 0.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Kotlebovci - ĽSNS",
+          "value": 0.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Spravodlivosť",
+          "value": 0.1,
+          "grounded": true,
+          "reason": ""
+        }
+      ],
+      "mismatches": [],
+      "pollId": null
+    },
+    {
+      "agency": "AKO",
+      "url": "https://ako.sk/wp-content/uploads/2026/06/ag.AKO_VOLEBNE-PREF-JUN-2026-tlacova-sprava-FF.pdf",
+      "discoveredBy": "site",
+      "label": "AKO's own PDF press release on voting preferences for June 2026, a new national parliamentary poll.",
+      "outcome": "skipped",
+      "reason": "not newer than the watermark (2026-06-18 <= 2026-10-28)",
+      "extraction": {
+        "fieldworkStart": "2026-06-09",
+        "fieldworkEnd": "2026-06-18",
+        "sampleSize": 1000,
+        "results": [
+          {
+            "party": "Progresívne Slovensko",
+            "percent": 20
+          },
+          {
+            "party": "SMER - sociálna demokracia",
+            "percent": 18.6
+          },
+          {
+            "party": "Republika",
+            "percent": 9.5
+          },
+          {
+            "party": "HLAS - sociálna demokracia",
+            "percent": 8.6
+          },
+          {
+            "party": "SaS (Sloboda a solidarita)",
+            "percent": 8.4
+          },
+          {
+            "party": "KDH (Kresťanskodemokratické hnutie)",
+            "percent": 8
+          },
+          {
+            "party": "HNUTIE SLOVENSKO",
+            "percent": 7.3
+          },
+          {
+            "party": "Demokrati",
+            "percent": 6.2
+          },
+          {
+            "party": "SNS (Slovenská národná strana)",
+            "percent": 4.9
+          },
+          {
+            "party": "Magyar Szövetség - Maďarská aliancia",
+            "percent": 3.2
+          },
+          {
+            "party": "SME RODINA",
+            "percent": 2.5
+          },
+          {
+            "party": "Právo na pravdu (PRAVDA)",
+            "percent": 2.3
+          },
+          {
+            "party": "Strana vidieka",
+            "percent": 0.3
+          },
+          {
+            "party": "Karma",
+            "percent": 0.2
+          }
+        ],
+        "notes": "The table contains two percentage columns (JÚN 2026 and MÁJ 2026); only the JÚN 2026 column (the announced poll) was transcribed. Karma has no value for MÁJ 2026 (printed as \"-\"), which does not affect the June figures."
+      },
+      "unmapped": [
+        {
+          "party": "Karma",
+          "percent": 0.2
+        }
+      ],
+      "grounding": [
+        {
+          "party": "Progresívne Slovensko",
+          "value": 20,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SMER - sociálna demokracia",
+          "value": 18.6,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Republika",
+          "value": 9.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HLAS - sociálna demokracia",
+          "value": 8.6,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SaS (Sloboda a solidarita)",
+          "value": 8.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "KDH (Kresťanskodemokratické hnutie)",
+          "value": 8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HNUTIE SLOVENSKO",
+          "value": 7.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Demokrati",
+          "value": 6.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SNS (Slovenská národná strana)",
+          "value": 4.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Magyar Szövetség - Maďarská aliancia",
+          "value": 3.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SME RODINA",
+          "value": 2.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Právo na pravdu (PRAVDA)",
+          "value": 2.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Strana vidieka",
+          "value": 0.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Karma",
+          "value": 0.2,
+          "grounded": true,
+          "reason": ""
+        }
+      ],
+      "mismatches": [],
+      "pollId": null
+    },
+    {
+      "agency": "AKO",
+      "url": "https://ako.sk/wp-content/uploads/2025/07/ag.AKO_VOLEBNE-PREF-JUL-2025-tlacova-sprava.pdf",
+      "discoveredBy": "site",
+      "label": "PDF press release titled 'VOLEBNÉ PREFERENCIE JÚL 2025' – directly matches the latest polling period needed (after 2026-10-28 reference baseline, though dated July 2025 which appears to be the most recent available)",
+      "outcome": "skipped",
+      "reason": "not newer than the watermark (2025-07-15 <= 2026-10-28)",
+      "extraction": {
+        "fieldworkStart": "2025-07-08",
+        "fieldworkEnd": "2025-07-15",
+        "sampleSize": 1000,
+        "results": [
+          {
+            "party": "Progresívne Slovensko",
+            "percent": 22.1
+          },
+          {
+            "party": "SMER - sociálna demokracia",
+            "percent": 19.4
+          },
+          {
+            "party": "HLAS - sociálna demokracia",
+            "percent": 12.4
+          },
+          {
+            "party": "SLOVENSKO",
+            "percent": 8.3
+          },
+          {
+            "party": "Republika",
+            "percent": 8
+          },
+          {
+            "party": "SaS (Sloboda a solidarita)",
+            "percent": 7.5
+          },
+          {
+            "party": "KDH (Kresťanskodemokratické hnutie)",
+            "percent": 6.6
+          },
+          {
+            "party": "SNS (Slovenská národná strana)",
+            "percent": 4.2
+          },
+          {
+            "party": "Demokrati",
+            "percent": 4.1
+          },
+          {
+            "party": "Magyar Szövetség - Maďarská aliancia",
+            "percent": 3.5
+          },
+          {
+            "party": "SME RODINA",
+            "percent": 2.6
+          },
+          {
+            "party": "NÁRODNÁ KOALÍCIA/ NEZÁVISLÍ KANDIDÁTI",
+            "percent": 0.7
+          },
+          {
+            "party": "Kotlebovci - ĽSNS",
+            "percent": 0.4
+          },
+          {
+            "party": "Zdravý rozum",
+            "percent": 0.2
+          }
+        ],
+        "notes": "The document contains a trend column for JÚN 2025 alongside JÚL 2025; only the JÚL 2025 column (the announced poll) was transcribed. The confidence interval for 'Zdravý rozum' is printed as '0,0 0,4' (missing dash), but this does not affect the percentage value."
+      },
+      "unmapped": [
+        {
+          "party": "NÁRODNÁ KOALÍCIA/ NEZÁVISLÍ KANDIDÁTI",
+          "percent": 0.7
+        },
+        {
+          "party": "Zdravý rozum",
+          "percent": 0.2
+        }
+      ],
+      "grounding": [
+        {
+          "party": "Progresívne Slovensko",
+          "value": 22.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SMER - sociálna demokracia",
+          "value": 19.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HLAS - sociálna demokracia",
+          "value": 12.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SLOVENSKO",
+          "value": 8.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Republika",
+          "value": 8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SaS (Sloboda a solidarita)",
+          "value": 7.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "KDH (Kresťanskodemokratické hnutie)",
+          "value": 6.6,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SNS (Slovenská národná strana)",
+          "value": 4.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Demokrati",
+          "value": 4.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Magyar Szövetség - Maďarská aliancia",
+          "value": 3.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SME RODINA",
+          "value": 2.6,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "NÁRODNÁ KOALÍCIA/ NEZÁVISLÍ KANDIDÁTI",
+          "value": 0.7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Kotlebovci - ĽSNS",
+          "value": 0.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Zdravý rozum",
+          "value": 0.2,
+          "grounded": true,
+          "reason": ""
+        }
+      ],
+      "mismatches": [],
+      "pollId": null
+    },
+    {
+      "agency": "AKO",
+      "url": "https://ako.sk/wp-content/uploads/2025/06/ag.AKO_VOLEBNE-PREF-JUN-2025-tlacova-sprava-.pdf",
+      "discoveredBy": "site",
+      "label": "PDF press release 'VOLEBNÉ PREFERENCIE JÚN 2025' – AKO agency's own national parliamentary voting preference poll release",
+      "outcome": "skipped",
+      "reason": "not newer than the watermark (2025-06-19 <= 2026-10-28)",
+      "extraction": {
+        "fieldworkStart": "2025-06-11",
+        "fieldworkEnd": "2025-06-19",
+        "sampleSize": 1000,
+        "results": [
+          {
+            "party": "Progresívne Slovensko",
+            "percent": 22.5
+          },
+          {
+            "party": "SMER - sociálna demokracia",
+            "percent": 19.3
+          },
+          {
+            "party": "HLAS - sociálna demokracia",
+            "percent": 12.1
+          },
+          {
+            "party": "Republika",
+            "percent": 8.1
+          },
+          {
+            "party": "SLOVENSKO",
+            "percent": 8
+          },
+          {
+            "party": "SaS (Sloboda a solidarita)",
+            "percent": 7.3
+          },
+          {
+            "party": "KDH (Kresťanskodemokratické hnutie)",
+            "percent": 6.9
+          },
+          {
+            "party": "Demokrati",
+            "percent": 4.8
+          },
+          {
+            "party": "SNS (Slovenská národná strana)",
+            "percent": 4.1
+          },
+          {
+            "party": "Magyar Szövetség - Maďarská aliancia",
+            "percent": 3.4
+          },
+          {
+            "party": "SME RODINA",
+            "percent": 2.7
+          },
+          {
+            "party": "Pirátska strana – Slovensko",
+            "percent": 0.3
+          },
+          {
+            "party": "Komunistická strana Slovenska (KSS)",
+            "percent": 0.3
+          },
+          {
+            "party": "MOST–HÍD 2023",
+            "percent": 0.1
+          },
+          {
+            "party": "Národná koalícia/Nezávislí kandidáti",
+            "percent": 0.1
+          }
+        ],
+        "notes": ""
+      },
+      "unmapped": [
+        {
+          "party": "Pirátska strana – Slovensko",
+          "percent": 0.3
+        },
+        {
+          "party": "Komunistická strana Slovenska (KSS)",
+          "percent": 0.3
+        },
+        {
+          "party": "MOST–HÍD 2023",
+          "percent": 0.1
+        },
+        {
+          "party": "Národná koalícia/Nezávislí kandidáti",
+          "percent": 0.1
+        }
+      ],
+      "grounding": [
+        {
+          "party": "Progresívne Slovensko",
+          "value": 22.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SMER - sociálna demokracia",
+          "value": 19.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HLAS - sociálna demokracia",
+          "value": 12.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Republika",
+          "value": 8.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SLOVENSKO",
+          "value": 8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SaS (Sloboda a solidarita)",
+          "value": 7.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "KDH (Kresťanskodemokratické hnutie)",
+          "value": 6.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Demokrati",
+          "value": 4.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SNS (Slovenská národná strana)",
+          "value": 4.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Magyar Szövetség - Maďarská aliancia",
+          "value": 3.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SME RODINA",
+          "value": 2.7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Pirátska strana – Slovensko",
+          "value": 0.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Komunistická strana Slovenska (KSS)",
+          "value": 0.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "MOST–HÍD 2023",
+          "value": 0.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Národná koalícia/Nezávislí kandidáti",
+          "value": 0.1,
+          "grounded": true,
+          "reason": ""
+        }
+      ],
+      "mismatches": [],
+      "pollId": null
+    },
+    {
+      "agency": "AKO",
+      "url": "https://ako.sk/wp-content/uploads/2025/06/ag.AKO_VOLEBNE-PREF-MAJ-2025-tlacova-sprava.pdf",
+      "discoveredBy": "site",
+      "label": "PDF press release 'VOLEBNÉ PREFERENCIE MÁJ 2025' – AKO agency's national parliamentary poll",
+      "outcome": "skipped",
+      "reason": "not newer than the watermark (2025-05-26 <= 2026-10-28)",
+      "extraction": {
+        "fieldworkStart": "2025-05-19",
+        "fieldworkEnd": "2025-05-26",
+        "sampleSize": 1000,
+        "results": [
+          {
+            "party": "Progresívne Slovensko",
+            "percent": 21.5
+          },
+          {
+            "party": "SMER - sociálna demokracia",
+            "percent": 19
+          },
+          {
+            "party": "HLAS - sociálna demokracia",
+            "percent": 12.1
+          },
+          {
+            "party": "SLOVENSKO",
+            "percent": 8.8
+          },
+          {
+            "party": "KDH (Kresťanskodemokratické hnutie)",
+            "percent": 7.8
+          },
+          {
+            "party": "Republika",
+            "percent": 7.3
+          },
+          {
+            "party": "SaS (Sloboda a Solidarita)",
+            "percent": 7.2
+          },
+          {
+            "party": "Demokrati",
+            "percent": 4.5
+          },
+          {
+            "party": "SNS (Slovenská národná strana)",
+            "percent": 4.2
+          },
+          {
+            "party": "Magyar Szövetség - Maďarská aliancia",
+            "percent": 3.5
+          },
+          {
+            "party": "SME RODINA",
+            "percent": 3
+          },
+          {
+            "party": "NÁRODNÁ KOALÍCIA/ NEZÁVISLÍ KANDIDÁTI",
+            "percent": 0.7
+          },
+          {
+            "party": "Komunistická strana Slovenska (KSS)",
+            "percent": 0.2
+          },
+          {
+            "party": "ZDRAVÝ ROZUM",
+            "percent": 0.2
+          }
+        ],
+        "notes": ""
+      },
+      "unmapped": [
+        {
+          "party": "NÁRODNÁ KOALÍCIA/ NEZÁVISLÍ KANDIDÁTI",
+          "percent": 0.7
+        },
+        {
+          "party": "Komunistická strana Slovenska (KSS)",
+          "percent": 0.2
+        },
+        {
+          "party": "ZDRAVÝ ROZUM",
+          "percent": 0.2
+        }
+      ],
+      "grounding": [
+        {
+          "party": "Progresívne Slovensko",
+          "value": 21.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SMER - sociálna demokracia",
+          "value": 19,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HLAS - sociálna demokracia",
+          "value": 12.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SLOVENSKO",
+          "value": 8.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "KDH (Kresťanskodemokratické hnutie)",
+          "value": 7.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Republika",
+          "value": 7.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SaS (Sloboda a Solidarita)",
+          "value": 7.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Demokrati",
+          "value": 4.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SNS (Slovenská národná strana)",
+          "value": 4.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Magyar Szövetség - Maďarská aliancia",
+          "value": 3.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SME RODINA",
+          "value": 3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "NÁRODNÁ KOALÍCIA/ NEZÁVISLÍ KANDIDÁTI",
+          "value": 0.7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Komunistická strana Slovenska (KSS)",
+          "value": 0.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "ZDRAVÝ ROZUM",
+          "value": 0.2,
+          "grounded": true,
+          "reason": ""
+        }
+      ],
+      "mismatches": [],
+      "pollId": null
+    },
+    {
+      "agency": "AKO",
+      "url": "https://ako.sk/wp-content/uploads/2025/04/ag.AKO_VOLEBNE-PREF-APRIL-2025-tlacova-sprava.pdf",
+      "discoveredBy": "site",
+      "label": "PDF press release 'VOLEBNÉ PREFERENCIE APRÍL 2025' – AKO agency's national parliamentary voting preferences poll",
+      "outcome": "skipped",
+      "reason": "not newer than the watermark (2025-04-17 <= 2026-10-28)",
+      "extraction": {
+        "fieldworkStart": "2025-04-10",
+        "fieldworkEnd": "2025-04-17",
+        "sampleSize": 1000,
+        "results": [
+          {
+            "party": "Progresívne Slovensko",
+            "percent": 22.5
+          },
+          {
+            "party": "SMER - sociálna demokracia",
+            "percent": 20.5
+          },
+          {
+            "party": "HLAS - sociálna demokracia",
+            "percent": 12
+          },
+          {
+            "party": "SLOVENSKO",
+            "percent": 8.7
+          },
+          {
+            "party": "KDH (Kresťanskodemokratické hnutie)",
+            "percent": 7.3
+          },
+          {
+            "party": "SaS (Sloboda a Solidarita)",
+            "percent": 7.1
+          },
+          {
+            "party": "Republika",
+            "percent": 7
+          },
+          {
+            "party": "Demokrati",
+            "percent": 4.2
+          },
+          {
+            "party": "SNS (Slovenská národná strana)",
+            "percent": 4.1
+          },
+          {
+            "party": "Magyar Szövetség - Maďarská aliancia",
+            "percent": 4
+          },
+          {
+            "party": "SME RODINA",
+            "percent": 1.5
+          },
+          {
+            "party": "NÁRODNÁ KOALÍCIA/ NEZÁVISLÍ KANDIDÁTI",
+            "percent": 0.3
+          },
+          {
+            "party": "Komunistická strana Slovenska (KSS)",
+            "percent": 0.3
+          },
+          {
+            "party": "Kresťanská únia",
+            "percent": 0.2
+          },
+          {
+            "party": "ZDRAVÝ ROZUM",
+            "percent": 0.2
+          },
+          {
+            "party": "Za ľudí",
+            "percent": 0.1
+          }
+        ],
+        "notes": "The label \"NÁRODNÁ KOALÍCIA/ NEZÁVISLÍ KANDIDÁTI\" is printed split across two lines in the source. The table also contains a March 2025 trend column, which was not used; values reported are from the April 2025 column (% z rozhodnutých voličov)."
+      },
+      "unmapped": [
+        {
+          "party": "NÁRODNÁ KOALÍCIA/ NEZÁVISLÍ KANDIDÁTI",
+          "percent": 0.3
+        },
+        {
+          "party": "Komunistická strana Slovenska (KSS)",
+          "percent": 0.3
+        },
+        {
+          "party": "Kresťanská únia",
+          "percent": 0.2
+        },
+        {
+          "party": "ZDRAVÝ ROZUM",
+          "percent": 0.2
+        }
+      ],
+      "grounding": [
+        {
+          "party": "Progresívne Slovensko",
+          "value": 22.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SMER - sociálna demokracia",
+          "value": 20.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HLAS - sociálna demokracia",
+          "value": 12,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SLOVENSKO",
+          "value": 8.7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "KDH (Kresťanskodemokratické hnutie)",
+          "value": 7.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SaS (Sloboda a Solidarita)",
+          "value": 7.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Republika",
+          "value": 7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Demokrati",
+          "value": 4.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SNS (Slovenská národná strana)",
+          "value": 4.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Magyar Szövetség - Maďarská aliancia",
+          "value": 4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SME RODINA",
+          "value": 1.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "NÁRODNÁ KOALÍCIA/ NEZÁVISLÍ KANDIDÁTI",
+          "value": 0.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Komunistická strana Slovenska (KSS)",
+          "value": 0.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Kresťanská únia",
+          "value": 0.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "ZDRAVÝ ROZUM",
+          "value": 0.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Za ľudí",
+          "value": 0.1,
+          "grounded": true,
+          "reason": ""
+        }
+      ],
+      "mismatches": [],
+      "pollId": null
+    },
+    {
+      "agency": "AKO",
+      "url": "https://joj24.noviny.sk/prieskumy/1289698-prieskum-joj-24-ukazal-presuny-volicov-kolko-ich-zostalo-vernych-smeru",
+      "discoveredBy": "site",
+      "label": "JOJ 24 national voting preference poll article with explicit agency branding and parliamentary election focus",
+      "outcome": "failed",
+      "reason": "extraction needs at least 3 parties (got 0)",
+      "extraction": null,
+      "unmapped": [],
+      "grounding": [],
+      "mismatches": [],
+      "pollId": null
+    },
+    {
+      "agency": "Focus",
+      "url": "https://www.focus-research.sk/archiv/volebne-preferencie-politickych-stran-november-2026/",
+      "discoveredBy": "site",
+      "label": "National parliamentary voting preferences for November 2026 — the latest poll already collected for this agency (ended 2026-11-21), matching the cutoff date exactly.",
+      "outcome": "added",
+      "reason": "",
+      "extraction": {
+        "fieldworkStart": "2026-11-16",
+        "fieldworkEnd": "2026-11-24",
+        "sampleSize": 1013,
+        "results": [
+          {
+            "party": "Koalícia Progresívne Slovensko + Demokrati",
+            "percent": 22.2
+          },
+          {
+            "party": "SMER – SD",
+            "percent": 17.3
+          },
+          {
+            "party": "REPUBLIKA",
+            "percent": 11.2
+          },
+          {
+            "party": "Hnutie Slovensko",
+            "percent": 10.4
+          },
+          {
+            "party": "HLAS – SD",
+            "percent": 8.8
+          },
+          {
+            "party": "SaS",
+            "percent": 6.6
+          },
+          {
+            "party": "KDH",
+            "percent": 6.1
+          },
+          {
+            "party": "Maďarská aliancia – Magyar Szövetség",
+            "percent": 4.4
+          },
+          {
+            "party": "SNS",
+            "percent": 3.3
+          },
+          {
+            "party": "Právo na pravdu",
+            "percent": 3.1
+          },
+          {
+            "party": "SME RODINA",
+            "percent": 2.9
+          },
+          {
+            "party": "Za ľudí",
+            "percent": 1.4
+          },
+          {
+            "party": "Strana vidieka",
+            "percent": 0.9
+          },
+          {
+            "party": "Konzervatívci - Kresťanská únia",
+            "percent": 0.6
+          },
+          {
+            "party": "iná strana",
+            "percent": 0.8
+          }
+        ],
+        "notes": "The row 'Demokrati' shows 'x' for november 2026 (only an október 2026 value of 5,8% is printed), so no November value could be recorded for it. The table contains two result columns (november 2026 and október 2026); only the november 2026 column was transcribed."
+      },
+      "unmapped": [
+        {
+          "party": "Koalícia Progresívne Slovensko + Demokrati",
+          "percent": 22.2
+        },
+        {
+          "party": "Konzervatívci - Kresťanská únia",
+          "percent": 0.6
+        },
+        {
+          "party": "iná strana",
+          "percent": 0.8
+        }
+      ],
+      "grounding": [
+        {
+          "party": "Koalícia Progresívne Slovensko + Demokrati",
+          "value": 22.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SMER – SD",
+          "value": 17.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "REPUBLIKA",
+          "value": 11.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Hnutie Slovensko",
+          "value": 10.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HLAS – SD",
+          "value": 8.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SaS",
+          "value": 6.6,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "KDH",
+          "value": 6.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Maďarská aliancia – Magyar Szövetség",
+          "value": 4.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SNS",
+          "value": 3.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Právo na pravdu",
+          "value": 3.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SME RODINA",
+          "value": 2.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Za ľudí",
+          "value": 1.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Strana vidieka",
+          "value": 0.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Konzervatívci - Kresťanská únia",
+          "value": 0.6,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "iná strana",
+          "value": 0.8,
+          "grounded": true,
+          "reason": ""
+        }
+      ],
+      "mismatches": [],
+      "pollId": "sk-focus-2026-11-16"
+    },
+    {
+      "agency": "Focus",
+      "url": "https://www.focus-research.sk/archiv/volebne-preferencie-politickych-stran-oktober-2026/",
+      "discoveredBy": "site",
+      "label": "National parliamentary voting preferences for October 2026 — a new poll after the previous collection date, well within the recent period.",
+      "outcome": "skipped",
+      "reason": "not newer than the watermark (2026-10-19 <= 2026-11-21)",
+      "extraction": {
+        "fieldworkStart": "2026-10-12",
+        "fieldworkEnd": "2026-10-19",
+        "sampleSize": 1017,
+        "results": [
+          {
+            "party": "Progresívne Slovensko",
+            "percent": 17.4
+          },
+          {
+            "party": "SMER – SD",
+            "percent": 17
+          },
+          {
+            "party": "REPUBLIKA",
+            "percent": 11.3
+          },
+          {
+            "party": "Hnutie Slovensko",
+            "percent": 9.7
+          },
+          {
+            "party": "HLAS – SD",
+            "percent": 8.5
+          },
+          {
+            "party": "KDH",
+            "percent": 6.4
+          },
+          {
+            "party": "SaS",
+            "percent": 6.3
+          },
+          {
+            "party": "Demokrati",
+            "percent": 5.8
+          },
+          {
+            "party": "Maďarská aliancia – Magyar Szövetség",
+            "percent": 4.4
+          },
+          {
+            "party": "SME RODINA",
+            "percent": 4.3
+          },
+          {
+            "party": "SNS",
+            "percent": 3.5
+          },
+          {
+            "party": "Právo na pravdu",
+            "percent": 2.7
+          },
+          {
+            "party": "Za ľudí",
+            "percent": 1.1
+          },
+          {
+            "party": "Strana vidieka",
+            "percent": 1
+          },
+          {
+            "party": "Konzervatívci - Kresťanská únia",
+            "percent": 0.3
+          },
+          {
+            "party": "iná strana",
+            "percent": 0.3
+          }
+        ],
+        "notes": "The table prints two result columns (október 2026 and september 2026); only the október 2026 column is transcribed. For the last two rows ('Konzervatívci - Kresťanská únia' and 'iná strana') no 95% confidence interval is printed, just a dash, so the row reads '0,3% - 0,4%'; read as 0,3% for October 2026 and 0,4% for September 2026 by analogy with the other rows."
+      },
+      "unmapped": [
+        {
+          "party": "Konzervatívci - Kresťanská únia",
+          "percent": 0.3
+        },
+        {
+          "party": "iná strana",
+          "percent": 0.3
+        }
+      ],
+      "grounding": [
+        {
+          "party": "Progresívne Slovensko",
+          "value": 17.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SMER – SD",
+          "value": 17,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "REPUBLIKA",
+          "value": 11.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Hnutie Slovensko",
+          "value": 9.7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HLAS – SD",
+          "value": 8.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "KDH",
+          "value": 6.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SaS",
+          "value": 6.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Demokrati",
+          "value": 5.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Maďarská aliancia – Magyar Szövetség",
+          "value": 4.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SME RODINA",
+          "value": 4.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SNS",
+          "value": 3.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Právo na pravdu",
+          "value": 2.7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Za ľudí",
+          "value": 1.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Strana vidieka",
+          "value": 1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Konzervatívci - Kresťanská únia",
+          "value": 0.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "iná strana",
+          "value": 0.3,
+          "grounded": true,
+          "reason": ""
+        }
+      ],
+      "mismatches": [],
+      "pollId": null
+    },
+    {
+      "agency": "Focus",
+      "url": "https://www.focus-research.sk/archiv/volebne-preferencie-politickych-stran-september-2026/",
+      "discoveredBy": "site",
+      "label": "National parliamentary voting preferences for September 2026 — a new poll within the recent period after the previous collection date.",
+      "outcome": "skipped",
+      "reason": "not newer than the watermark (2026-09-07 <= 2026-11-21)",
+      "extraction": {
+        "fieldworkStart": "2026-09-01",
+        "fieldworkEnd": "2026-09-07",
+        "sampleSize": 1012,
+        "results": [
+          {
+            "party": "Progresívne Slovensko",
+            "percent": 17.3
+          },
+          {
+            "party": "SMER – SD",
+            "percent": 17.3
+          },
+          {
+            "party": "REPUBLIKA",
+            "percent": 12.4
+          },
+          {
+            "party": "Hnutie Slovensko",
+            "percent": 8.9
+          },
+          {
+            "party": "HLAS – SD",
+            "percent": 8.4
+          },
+          {
+            "party": "SaS",
+            "percent": 7.5
+          },
+          {
+            "party": "KDH",
+            "percent": 6.4
+          },
+          {
+            "party": "Demokrati",
+            "percent": 5
+          },
+          {
+            "party": "SNS",
+            "percent": 4
+          },
+          {
+            "party": "Maďarská aliancia – Magyar Szövetség",
+            "percent": 3.8
+          },
+          {
+            "party": "SME RODINA",
+            "percent": 3.2
+          },
+          {
+            "party": "Právo na pravdu",
+            "percent": 2.8
+          },
+          {
+            "party": "Za ľudí",
+            "percent": 1.6
+          },
+          {
+            "party": "Strana vidieka",
+            "percent": 0.6
+          },
+          {
+            "party": "Konzervatívci - Kresťanská únia",
+            "percent": 0.4
+          },
+          {
+            "party": "iná strana",
+            "percent": 0.4
+          }
+        ],
+        "notes": ""
+      },
+      "unmapped": [
+        {
+          "party": "Konzervatívci - Kresťanská únia",
+          "percent": 0.4
+        },
+        {
+          "party": "iná strana",
+          "percent": 0.4
+        }
+      ],
+      "grounding": [
+        {
+          "party": "Progresívne Slovensko",
+          "value": 17.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SMER – SD",
+          "value": 17.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "REPUBLIKA",
+          "value": 12.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Hnutie Slovensko",
+          "value": 8.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HLAS – SD",
+          "value": 8.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SaS",
+          "value": 7.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "KDH",
+          "value": 6.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Demokrati",
+          "value": 5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SNS",
+          "value": 4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Maďarská aliancia – Magyar Szövetség",
+          "value": 3.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SME RODINA",
+          "value": 3.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Právo na pravdu",
+          "value": 2.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Za ľudí",
+          "value": 1.6,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Strana vidieka",
+          "value": 0.6,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Konzervatívci - Kresťanská únia",
+          "value": 0.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "iná strana",
+          "value": 0.4,
+          "grounded": true,
+          "reason": ""
+        }
+      ],
+      "mismatches": [],
+      "pollId": null
+    },
+    {
+      "agency": "Focus",
+      "url": "https://www.focus-research.sk/archiv/volebne-preferencie-politickych-stran-jun-2026/",
+      "discoveredBy": "site",
+      "label": "National parliamentary voting preferences for June 2026 — a new poll after the previous collection date, within the recent period.",
+      "outcome": "skipped",
+      "reason": "not newer than the watermark (2026-06-29 <= 2026-11-21)",
+      "extraction": {
+        "fieldworkStart": "2026-06-22",
+        "fieldworkEnd": "2026-06-29",
+        "sampleSize": 1027,
+        "results": [
+          {
+            "party": "Progresívne Slovensko",
+            "percent": 18.1
+          },
+          {
+            "party": "SMER – SD",
+            "percent": 17.7
+          },
+          {
+            "party": "REPUBLIKA",
+            "percent": 11.6
+          },
+          {
+            "party": "Hnutie Slovensko",
+            "percent": 9
+          },
+          {
+            "party": "HLAS – SD",
+            "percent": 8
+          },
+          {
+            "party": "SaS",
+            "percent": 7
+          },
+          {
+            "party": "KDH",
+            "percent": 6.7
+          },
+          {
+            "party": "Demokrati",
+            "percent": 4.8
+          },
+          {
+            "party": "SNS",
+            "percent": 4.2
+          },
+          {
+            "party": "Maďarská aliancia – Magyar Szövetség",
+            "percent": 3.9
+          },
+          {
+            "party": "SME RODINA",
+            "percent": 2.8
+          },
+          {
+            "party": "Právo na pravdu",
+            "percent": 2.7
+          },
+          {
+            "party": "Za ľudí",
+            "percent": 1.6
+          },
+          {
+            "party": "Strana vidieka",
+            "percent": 0.4
+          },
+          {
+            "party": "Konzervatívci - Kresťanská únia",
+            "percent": 0.1
+          },
+          {
+            "party": "iná strana",
+            "percent": 1.4
+          }
+        ],
+        "notes": "The table has two percentage columns (jún 2026 and máj 2026); values transcribed are from the jún 2026 column, the poll being announced. For 'Strana vidieka', 'Konzervatívci - Kresťanská únia' and 'iná strana' the 95% confidence interval is printed as '-' (not given)."
+      },
+      "unmapped": [
+        {
+          "party": "Konzervatívci - Kresťanská únia",
+          "percent": 0.1
+        },
+        {
+          "party": "iná strana",
+          "percent": 1.4
+        }
+      ],
+      "grounding": [
+        {
+          "party": "Progresívne Slovensko",
+          "value": 18.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SMER – SD",
+          "value": 17.7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "REPUBLIKA",
+          "value": 11.6,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Hnutie Slovensko",
+          "value": 9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HLAS – SD",
+          "value": 8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SaS",
+          "value": 7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "KDH",
+          "value": 6.7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Demokrati",
+          "value": 4.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SNS",
+          "value": 4.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Maďarská aliancia – Magyar Szövetség",
+          "value": 3.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SME RODINA",
+          "value": 2.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Právo na pravdu",
+          "value": 2.7,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Za ľudí",
+          "value": 1.6,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Strana vidieka",
+          "value": 0.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Konzervatívci - Kresťanská únia",
+          "value": 0.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "iná strana",
+          "value": 1.4,
+          "grounded": true,
+          "reason": ""
+        }
+      ],
+      "mismatches": [],
+      "pollId": null
+    },
+    {
+      "agency": "Focus",
+      "url": "https://spravy.stvr.sk/2026/11/prieskum-focus-vidi-na-cele-koaliciu-ps-a-demokratov-smer-ma-takmer-o-pat-percent-menej/",
+      "discoveredBy": "site",
+      "label": "Article dated 2026-11, explicitly names Focus agency poll on parliamentary voting preferences (volebné preferencie), dated after the 2026-11-21 cutoff",
+      "outcome": "skipped",
+      "reason": "not newer than the watermark (2026-11-21 <= 2026-11-21)",
+      "extraction": {
+        "fieldworkStart": "2026-11-16",
+        "fieldworkEnd": "2026-11-21",
+        "sampleSize": 1013,
+        "results": [
+          {
+            "party": "koalícia PS a Demokrati",
+            "percent": 22.2
+          },
+          {
+            "party": "Smer-SD",
+            "percent": 17.3
+          },
+          {
+            "party": "Republika",
+            "percent": 11.2
+          },
+          {
+            "party": "Hnutie Slovensko",
+            "percent": 10.4
+          },
+          {
+            "party": "Hlas-SD",
+            "percent": 8.8
+          },
+          {
+            "party": "SaS",
+            "percent": 6.6
+          },
+          {
+            "party": "KDH",
+            "percent": 6.1
+          },
+          {
+            "party": "Maďarská aliancia",
+            "percent": 4.4
+          },
+          {
+            "party": "SNS",
+            "percent": 3.3
+          },
+          {
+            "party": "Právo na pravdu",
+            "percent": 3.1
+          },
+          {
+            "party": "Sme rodina",
+            "percent": 2.9
+          }
+        ],
+        "notes": "The text states fieldwork ran \"od 16. do 21. novembra\" without printing a year; the year 2026 was taken from the source URL (/2026/11/) and the page copyright notice. Party labels appear only in running text, not in a table; the first entry is printed as \"koalícia PS a Demokrati\"."
+      },
+      "unmapped": [],
+      "grounding": [
+        {
+          "party": "koalícia PS a Demokrati",
+          "value": 22.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Smer-SD",
+          "value": 17.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Republika",
+          "value": 11.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Hnutie Slovensko",
+          "value": 10.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Hlas-SD",
+          "value": 8.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SaS",
+          "value": 6.6,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "KDH",
+          "value": 6.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Maďarská aliancia",
+          "value": 4.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SNS",
+          "value": 3.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Právo na pravdu",
+          "value": 3.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Sme rodina",
+          "value": 2.9,
+          "grounded": true,
+          "reason": ""
+        }
+      ],
+      "mismatches": [],
+      "pollId": null
+    },
+    {
+      "agency": "Ipsos",
+      "url": "https://www.ipsos.com/sk-sk/ipsos-dennik-n-prieskum-volebnych-preferencii-november-2026",
+      "discoveredBy": "site",
+      "label": "National parliamentary voting-preference poll (volebných preferencií) with November 2026 date in URL and title, matching the latest collection date of 2026-11-20",
+      "outcome": "skipped",
+      "reason": "not newer than the watermark (2026-11-20 <= 2026-11-20)",
+      "extraction": {
+        "fieldworkStart": "2026-11-16",
+        "fieldworkEnd": "2026-11-20",
+        "sampleSize": 1009,
+        "results": [
+          {
+            "party": "Koalícia Progresívne Slovensko + Demokrati",
+            "percent": 24.1
+          },
+          {
+            "party": "Smer – SD",
+            "percent": 17.2
+          },
+          {
+            "party": "Republika",
+            "percent": 12.3
+          },
+          {
+            "party": "Hnutie Slovensko",
+            "percent": 10.8
+          },
+          {
+            "party": "Sloboda a Solidarita",
+            "percent": 8.5
+          },
+          {
+            "party": "KDH",
+            "percent": 6.9
+          },
+          {
+            "party": "Hlas – SD",
+            "percent": 6.8
+          },
+          {
+            "party": "Maďarská aliancia",
+            "percent": 4.3
+          },
+          {
+            "party": "Právo na Pravdu",
+            "percent": 2.4
+          },
+          {
+            "party": "*Sme rodina",
+            "percent": 2
+          },
+          {
+            "party": "Za ľudí",
+            "percent": 1.4
+          },
+          {
+            "party": "SNS",
+            "percent": 1
+          },
+          {
+            "party": "Iné strany",
+            "percent": 2.2
+          }
+        ],
+        "notes": "Trend table contains September 2026 and October 2026 columns as well; only the November 2026 (16. 11. - 20. 11.) column was transcribed. The label \"*Sme rodina\" is printed with a leading asterisk referring to a footnote about the party's name change (presented as \"Sme rodina a Sulíkovci\" in September 2026). Rows \"Progresívne Slovensko\" and \"Demokrati\" show \"-\" for November 2026 (no value printed) and are therefore omitted."
+      },
+      "unmapped": [
+        {
+          "party": "Koalícia Progresívne Slovensko + Demokrati",
+          "percent": 24.1
+        },
+        {
+          "party": "Iné strany",
+          "percent": 2.2
+        }
+      ],
+      "grounding": [
+        {
+          "party": "Koalícia Progresívne Slovensko + Demokrati",
+          "value": 24.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Smer – SD",
+          "value": 17.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Republika",
+          "value": 12.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Hnutie Slovensko",
+          "value": 10.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Sloboda a Solidarita",
+          "value": 8.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "KDH",
+          "value": 6.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Hlas – SD",
+          "value": 6.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Maďarská aliancia",
+          "value": 4.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Právo na Pravdu",
+          "value": 2.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "*Sme rodina",
+          "value": 2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Za ľudí",
+          "value": 1.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SNS",
+          "value": 1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Iné strany",
+          "value": 2.2,
+          "grounded": true,
+          "reason": ""
+        }
+      ],
+      "mismatches": [],
+      "pollId": null
+    },
+    {
+      "agency": "NMS",
+      "url": "https://nms.global/sk/volebny-model-november-2026/",
+      "discoveredBy": "site",
+      "label": "NMS's own volebný prieskum report page dated November 2026, matching the latest poll endpoint date of 2026-11-08",
+      "outcome": "skipped",
+      "reason": "not newer than the watermark (2026-11-08 <= 2026-11-08)",
+      "extraction": {
+        "fieldworkStart": "2026-11-05",
+        "fieldworkEnd": "2026-11-08",
+        "sampleSize": 1004,
+        "results": [
+          {
+            "party": "Progresívne Slovensko",
+            "percent": 19.2
+          },
+          {
+            "party": "SMER - SD",
+            "percent": 17.9
+          },
+          {
+            "party": "Republika",
+            "percent": 13
+          },
+          {
+            "party": "Hnutie SLOVENSKO",
+            "percent": 9.8
+          },
+          {
+            "party": "SaS",
+            "percent": 7.9
+          },
+          {
+            "party": "HLAS - SD",
+            "percent": 7.4
+          },
+          {
+            "party": "KDH",
+            "percent": 5
+          },
+          {
+            "party": "Demokrati",
+            "percent": 4.9
+          },
+          {
+            "party": "Magyar Szövetség",
+            "percent": 3.1
+          },
+          {
+            "party": "Právo na pravdu",
+            "percent": 3
+          },
+          {
+            "party": "Sme rodina",
+            "percent": 2.3
+          },
+          {
+            "party": "Za ľudí",
+            "percent": 1.9
+          },
+          {
+            "party": "SNS",
+            "percent": 1.9
+          },
+          {
+            "party": "ĽSNS",
+            "percent": 1.1
+          },
+          {
+            "party": "Kresťanská únia",
+            "percent": 0.5
+          },
+          {
+            "party": "Strana vidieka",
+            "percent": 0.4
+          }
+        ],
+        "notes": "Two charts contain November 2026 figures: the trend chart (ends at SNS 1,9 %) and the confidence-interval chart, which lists the same values plus three additional parties (ĽSNS 1,1 %, Kresťanská únia 0,5 %, Strana vidieka 0,4 %). All overlapping values are identical, so both sets were merged. The article text calls the Hungarian party 'Maďarská aliancia' while the charts print 'Magyar Szövetség'; the chart label was used."
+      },
+      "unmapped": [
+        {
+          "party": "Kresťanská únia",
+          "percent": 0.5
+        }
+      ],
+      "grounding": [
+        {
+          "party": "Progresívne Slovensko",
+          "value": 19.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SMER - SD",
+          "value": 17.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Republika",
+          "value": 13,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Hnutie SLOVENSKO",
+          "value": 9.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SaS",
+          "value": 7.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "HLAS - SD",
+          "value": 7.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "KDH",
+          "value": 5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Demokrati",
+          "value": 4.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Magyar Szövetség",
+          "value": 3.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Právo na pravdu",
+          "value": 3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Sme rodina",
+          "value": 2.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Za ľudí",
+          "value": 1.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SNS",
+          "value": 1.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "ĽSNS",
+          "value": 1.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Kresťanská únia",
+          "value": 0.5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Strana vidieka",
+          "value": 0.4,
+          "grounded": true,
+          "reason": ""
+        }
+      ],
+      "mismatches": [],
+      "pollId": null
+    },
+    {
+      "agency": "NMS",
+      "url": "https://spravy.stvr.sk/2026/11/prieskum-nms-ps-v-novembri-vedie-pred-smerom-hlas-predbehol-kdh/",
+      "discoveredBy": "site",
+      "label": "NMS national parliamentary poll dated November 2026, matching the agency and timeframe (at or after 2026-11-08)",
+      "outcome": "skipped",
+      "reason": "not newer than the watermark (2026-11-08 <= 2026-11-08)",
+      "extraction": {
+        "fieldworkStart": "2026-11-05",
+        "fieldworkEnd": "2026-11-08",
+        "sampleSize": 1004,
+        "results": [
+          {
+            "party": "Progresívne Slovensko (PS)",
+            "percent": 19.2
+          },
+          {
+            "party": "Smer-SD",
+            "percent": 17.9
+          },
+          {
+            "party": "Republika",
+            "percent": 13
+          },
+          {
+            "party": "hnutie Slovensko",
+            "percent": 9.8
+          },
+          {
+            "party": "SaS",
+            "percent": 7.9
+          },
+          {
+            "party": "Hlas-SD",
+            "percent": 7.4
+          },
+          {
+            "party": "KDH",
+            "percent": 5
+          },
+          {
+            "party": "Demokrati",
+            "percent": 4.9
+          },
+          {
+            "party": "Maďarská aliancia",
+            "percent": 3.1
+          },
+          {
+            "party": "Právo na pravdu",
+            "percent": 3
+          },
+          {
+            "party": "Sme rodina",
+            "percent": 2.3
+          },
+          {
+            "party": "Za ľudí",
+            "percent": 1.9
+          },
+          {
+            "party": "SNS",
+            "percent": 1.9
+          }
+        ],
+        "notes": "Fieldwork dates printed only as '5. 11. do 8. 11.' without a year; the year 2026 was taken from the source URL (/2026/11/) and the page copyright, not from the text itself. Two values are printed as words rather than digits: KDH 'piatimi percentami' (5) and Právo na pravdu 'tri percentá' (3); Republika is printed as '13 percentami'. The article is continuous prose, with no trend table."
+      },
+      "unmapped": [
+        {
+          "party": "Progresívne Slovensko (PS)",
+          "percent": 19.2
+        }
+      ],
+      "grounding": [
+        {
+          "party": "Progresívne Slovensko (PS)",
+          "value": 19.2,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Smer-SD",
+          "value": 17.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Republika",
+          "value": 13,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "hnutie Slovensko",
+          "value": 9.8,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SaS",
+          "value": 7.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Hlas-SD",
+          "value": 7.4,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "KDH",
+          "value": 5,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Demokrati",
+          "value": 4.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Maďarská aliancia",
+          "value": 3.1,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Právo na pravdu",
+          "value": 3,
+          "grounded": false,
+          "reason": "value 3 not found near \"Právo na pravdu\" in source text"
+        },
+        {
+          "party": "Sme rodina",
+          "value": 2.3,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "Za ľudí",
+          "value": 1.9,
+          "grounded": true,
+          "reason": ""
+        },
+        {
+          "party": "SNS",
+          "value": 1.9,
+          "grounded": true,
+          "reason": ""
+        }
+      ],
+      "mismatches": [],
+      "pollId": null
+    }
+  ],
+  "aggregatorGaps": [],
+  "addedPolls": [
+    {
+      "id": "sk-focus-2026-11-16",
+      "countryId": "sk",
+      "electionId": "sk-2024",
+      "agency": "Focus",
+      "fieldworkStart": "2026-11-16",
+      "fieldworkEnd": "2026-11-24",
+      "sampleSize": 1013,
+      "sourceUrl": "https://www.focus-research.sk/archiv/volebne-preferencie-politickych-stran-november-2026/",
+      "results": {
+        "smer": 17.3,
+        "republika": 11.2,
+        "olano": 10.4,
+        "hlas": 8.8,
+        "sas": 6.6,
+        "kdh": 6.1,
+        "madarska_aliancia": 4.4,
+        "sns": 3.3,
+        "pravo_na_pravdu": 3.1,
+        "sme_rodina": 2.9,
+        "za_ludi": 1.4,
+        "strana_vidieka": 0.9
+      }
+    }
+  ]
+}

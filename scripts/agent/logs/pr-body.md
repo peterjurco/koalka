@@ -1,18 +1,25 @@
-Automated poll watch run of 2026-11-09.
+Automated poll watch run of 2026-11-30.
 
-Watermarks at start: AKO 2026-09-21, Focus 2026-10-19, Ipsos 2026-10-19. Leads examined: 12.
+Watermarks at start: AKO 2026-10-28, Focus 2026-11-21, Ipsos 2026-11-20, NMS 2026-11-08. Leads examined: 17.
 
 ## Added
 
-- **sk-ako-2026-10** — AKO, fieldwork 2026-10-21 to 2026-10-28, n=1000
-  - source: https://ako.sk/wp-content/uploads/2026/10/ag.AKO_VOLEBNE-PREF-OKTOBER-2026-tlacova-sprava.pdf
+- **sk-focus-2026-11-16** — Focus, fieldwork 2026-11-16 to 2026-11-24, n=1013
+  - source: https://www.focus-research.sk/archiv/volebne-preferencie-politickych-stran-november-2026/
   - found via: site
 
 ## Needs your attention
 
-### AKO — https://ako.sk/wp-content/uploads/2026/10/ag.AKO_VOLEBNE-PREF-OKTOBER-2026-tlacova-sprava.pdf
+### AKO — https://joj24.noviny.sk/prieskumy/1289698-prieskum-joj-24-ukazal-presuny-volicov-kolko-ich-zostalo-vernych-smeru
 
-- model notes: Riadok "Ostatné strany" má v stĺpci OKTÓBER 2026 uvedené "-" (žiadna hodnota), preto nie je zahrnutý vo výsledkoch; hodnota 3,3 % pri tomto riadku patrí stĺpcu SEPTEMBER 2026.
+- failed: extraction needs at least 3 parties (got 0)
+
+### Focus — https://www.focus-research.sk/archiv/volebne-preferencie-politickych-stran-november-2026/
+
+- `Koalícia Progresívne Slovensko + Demokrati` at 22.2% is not in parties.json — the poll was ingested without it.
+- `Konzervatívci - Kresťanská únia` at 0.6% is not in parties.json — the poll was ingested without it.
+- `iná strana` at 0.8% is not in parties.json — the poll was ingested without it.
+- model notes: The row 'Demokrati' shows 'x' for november 2026 (only an október 2026 value of 5,8% is printed), so no November value could be recorded for it. The table contains two result columns (november 2026 and október 2026); only the november 2026 column was transcribed.
 
 
 ---

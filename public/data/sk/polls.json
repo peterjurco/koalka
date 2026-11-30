@@ -8047,5 +8047,45 @@
         "sme_rodina": 0
       }
     }
+  },
+  {
+    "id": "sk-focus-2026-11-16",
+    "countryId": "sk",
+    "electionId": "sk-2024",
+    "agency": "Focus",
+    "fieldworkStart": "2026-11-16",
+    "fieldworkEnd": "2026-11-24",
+    "sampleSize": 1013,
+    "sourceUrl": "https://www.focus-research.sk/archiv/volebne-preferencie-politickych-stran-november-2026/",
+    "results": {
+      "smer": 17.3,
+      "republika": 11.2,
+      "olano": 10.4,
+      "hlas": 8.8,
+      "sas": 6.6,
+      "kdh": 6.1,
+      "madarska_aliancia": 4.4,
+      "sns": 3.3,
+      "pravo_na_pravdu": 3.1,
+      "sme_rodina": 2.9,
+      "za_ludi": 1.4,
+      "strana_vidieka": 0.9
+    },
+    "metadata": {
+      "seatProjection": {
+        "smer": 43,
+        "republika": 28,
+        "olano": 26,
+        "hlas": 22,
+        "sas": 16,
+        "kdh": 15,
+        "madarska_aliancia": 0,
+        "sns": 0,
+        "pravo_na_pravdu": 0,
+        "sme_rodina": 0,
+        "za_ludi": 0,
+        "strana_vidieka": 0
+      }
+    }
   }
 ]
