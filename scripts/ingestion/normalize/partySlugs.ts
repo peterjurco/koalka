@@ -162,6 +162,7 @@ add(
   "Progresívne Slovensko + Demokrati",
   "Progresívne Slovensko / Demokrati",
   "Koalícia PS a Demokrati",
+  "Koalícia Progresívne Slovensko + Demokrati", // Focus, Nov 2026
   "PS+D",
 );
 add(

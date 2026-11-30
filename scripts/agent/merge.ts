@@ -17,6 +17,16 @@ function dedupKey(poll: NormalizedPoll): string {
 }
 
 /**
+ * Same agency, same fieldwork start: almost certainly one poll whose end date differs
+ * between sources (a press article said 16–21 Nov, the agency's own page 16–24 Nov).
+ * Adding it again would put a duplicate on the chart, so it is skipped and the run
+ * report names the poll already on file.
+ */
+function startKey(poll: NormalizedPoll): string {
+  return `${poll.agency}|${poll.fieldworkStart}`;
+}
+
+/**
  * Merge newly extracted polls into the existing array. Existing polls are never modified
  * — the agent only appends. Anything it declines to add is returned with a reason so the
  * PR can say so out loud.
@@ -28,6 +38,7 @@ export function mergePolls(
 ): MergeResult {
   const takenIds = new Set(existing.map((p) => p.id));
   const seenKeys = new Set(existing.map(dedupKey));
+  const byStart = new Map(existing.map((p) => [startKey(p), p]));
 
   const added: NormalizedPoll[] = [];
   const rejected: { poll: NormalizedPoll; reason: string }[] = [];
@@ -50,9 +61,21 @@ export function mergePolls(
       continue;
     }
 
+    const sameStart = byStart.get(startKey(poll));
+    if (sameStart != null) {
+      rejected.push({
+        poll,
+        reason:
+          `likely the same poll as ${sameStart.id} (same agency and fieldwork start; ` +
+          `ends ${poll.fieldworkEnd} here, ${sameStart.fieldworkEnd} on file) — check the dates`,
+      });
+      continue;
+    }
+
     const id = assignPollId(poll, takenIds);
     takenIds.add(id);
     seenKeys.add(key);
+    byStart.set(startKey(poll), poll);
     added.push({ ...poll, id });
   }
 
