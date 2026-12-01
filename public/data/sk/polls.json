@@ -8047,5 +8047,45 @@
         "sme_rodina": 0
       }
     }
+  },
+  {
+    "id": "sk-ako-2026-11",
+    "countryId": "sk",
+    "electionId": "sk-2024",
+    "agency": "AKO",
+    "fieldworkStart": "2026-11-18",
+    "fieldworkEnd": "2026-11-28",
+    "sampleSize": 1000,
+    "sourceUrl": "https://ako.sk/wp-content/uploads/2026/12/ag.AKO_VOLEBNE-PREF-NOVEMBER-2026-tlacova-sprava-final.pdf",
+    "results": {
+      "ps_demokrati": 24.2,
+      "smer": 17.2,
+      "republika": 10.7,
+      "olano": 8.7,
+      "sas": 8.4,
+      "hlas": 8.1,
+      "kdh": 7.9,
+      "sns": 4.4,
+      "madarska_aliancia": 3.6,
+      "sme_rodina": 3.1,
+      "pravo_na_pravdu": 2,
+      "lsns": 0.5
+    },
+    "metadata": {
+      "seatProjection": {
+        "ps_demokrati": 43,
+        "smer": 30,
+        "republika": 19,
+        "olano": 15,
+        "sas": 15,
+        "hlas": 14,
+        "kdh": 14,
+        "sns": 0,
+        "madarska_aliancia": 0,
+        "sme_rodina": 0,
+        "pravo_na_pravdu": 0,
+        "lsns": 0
+      }
+    }
   }
 ]
