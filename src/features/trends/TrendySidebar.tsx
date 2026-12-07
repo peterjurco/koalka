@@ -1,9 +1,12 @@
-import { useEffect, useRef, useState, useCallback } from "react";
+import { useEffect, useMemo, useRef, useState, useCallback } from "react";
 import type { ElectionRules, PartyId } from "../../data/types.ts";
 import type { Party } from "../../data/types.ts";
 import { ElectoralListBadge } from "../../components/ui/ElectoralListBadge.tsx";
 import { isElectoralList } from "../../core/coalition/electoralLists.ts";
 import { AddSumModal } from "./AddSumModal.tsx";
+import { useStore } from "../../state/store.ts";
+import { aggregatePollsByMonth } from "../../core/aggregation/index.ts";
+import { sortPartiesByLatestAverage } from "./partyOrder.ts";
 import type { PartySum } from "./trendyStorage.ts";
 import { TrashIcon } from "../../icons/TrashIcon.tsx";
 import {
@@ -135,7 +138,12 @@ export function TrendySidebar({ parties, rules, electionId, onStateChange }: Tre
     setVisibleSumIds((prev) => new Set(prev).add(id));
   }, []);
 
-  const sortedParties = [...parties].sort((a, b) => a.order - b.order);
+  // All polls in percent, not the toolbar's filtered set, so the order stays put while filtering.
+  const polls = useStore((s) => s.polls);
+  const sortedParties = useMemo(
+    () => sortPartiesByLatestAverage(parties, aggregatePollsByMonth(polls, "results")),
+    [parties, polls],
+  );
 
   return (
     <>

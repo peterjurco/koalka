@@ -62,20 +62,23 @@ export function PollsToolbar() {
   return (
     <div className="polls-toolbar">
       <div className="polls-toolbar-row">
-        <label className="polls-toolbar-label">
-          Voľby
-          <select
-            className="polls-toolbar-select"
-            value={electionId}
-            onChange={(e) => setElection(countryId, e.target.value)}
-          >
-            {ELECTION_OPTIONS.map((o) => (
-              <option key={o.value} value={o.value}>
-                {o.label}
-              </option>
-            ))}
-          </select>
-        </label>
+        {/* Only one election for now; the picker comes back once there is a choice. */}
+        {ELECTION_OPTIONS.length > 1 && (
+          <label className="polls-toolbar-label">
+            Voľby
+            <select
+              className="polls-toolbar-select"
+              value={electionId}
+              onChange={(e) => setElection(countryId, e.target.value)}
+            >
+              {ELECTION_OPTIONS.map((o) => (
+                <option key={o.value} value={o.value}>
+                  {o.label}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
 
         <label className="polls-toolbar-label">
           Agentúra
