@@ -8087,5 +8087,47 @@
         "lsns": 0
       }
     }
+  },
+  {
+    "id": "sk-nms-2026-12",
+    "countryId": "sk",
+    "electionId": "sk-2024",
+    "agency": "NMS",
+    "fieldworkStart": "2026-12-03",
+    "fieldworkEnd": "2026-12-07",
+    "sampleSize": 1002,
+    "sourceUrl": "https://nms.global/sk/volebny-model-december-2026/",
+    "results": {
+      "ps_demokrati": 25,
+      "smer": 16.4,
+      "republika": 13.5,
+      "olano": 9.5,
+      "hlas": 7.8,
+      "sas": 7.4,
+      "kdh": 5.4,
+      "madarska_aliancia": 3.8,
+      "pravo_na_pravdu": 3.4,
+      "za_ludi": 1.9,
+      "sme_rodina": 1.8,
+      "sns": 1.6,
+      "lsns": 0.7
+    },
+    "metadata": {
+      "seatProjection": {
+        "ps_demokrati": 44,
+        "smer": 29,
+        "republika": 24,
+        "olano": 17,
+        "hlas": 14,
+        "sas": 13,
+        "kdh": 9,
+        "madarska_aliancia": 0,
+        "pravo_na_pravdu": 0,
+        "za_ludi": 0,
+        "sme_rodina": 0,
+        "sns": 0,
+        "lsns": 0
+      }
+    }
   }
 ]
