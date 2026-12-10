@@ -2,14 +2,19 @@ import { useRef, useState } from 'react';
 import { TrashIcon } from '../../icons/TrashIcon.tsx';
 import type { ElectionRules, Party, PartyId } from '../../data/types.ts';
 import type { CoalitionResult } from '../../core/coalition/types.ts';
+import type { CoalitionTrend } from '../../core/coalition/index.ts';
 import { isElectoralList } from '../../core/coalition/electoralLists.ts';
 import { ElectoralListBadge } from '../../components/ui/ElectoralListBadge.tsx';
 import { useIsMobile } from '../../utils/useMediaQuery.ts';
 import type { SavedCoalition } from './coalitionStorage.ts';
+import { CoalitionSparkline } from './CoalitionSparkline.tsx';
+import { CoalitionTrendModal } from './CoalitionTrendModal.tsx';
 
 interface Props {
   coalitions: SavedCoalition[];
   coalitionResults: Array<CoalitionResult | null>;
+  /** Seat trend over all polls, per coalition (same order as coalitions) */
+  coalitionTrends: CoalitionTrend[];
   parties: Party[];
   rules: ElectionRules;
   onAdd: (coalition: SavedCoalition) => void;
@@ -125,6 +130,7 @@ function MajorityBadge({ short }: { short: number | null }) {
 export function CoalitionBuilder({
   coalitions,
   coalitionResults,
+  coalitionTrends,
   parties,
   rules,
   onAdd,
@@ -137,6 +143,22 @@ export function CoalitionBuilder({
   const [draftPartyIds, setDraftPartyIds] = useState<string[]>([]);
   const [dragOverIndex, setDragOverIndex] = useState<number | null>(null);
   const dragIndex = useRef<number | null>(null);
+  const [trendCoalitionId, setTrendCoalitionId] = useState<string | null>(null);
+  const majority = Math.floor(rules.totalSeats / 2) + 1;
+  const constitutional = Math.ceil((rules.totalSeats * 3) / 5);
+
+  const trendButton = (coalition: SavedCoalition, i: number) => (
+    <button
+      type="button"
+      className="coalition-sparkline-btn"
+      onClick={() => setTrendCoalitionId(coalition.id)}
+      title="Zobraziť vývoj mandátov"
+      aria-label="Zobraziť vývoj mandátov"
+    >
+      <CoalitionSparkline months={coalitionTrends[i]?.months ?? []} majority={majority} />
+    </button>
+  );
+  const trendIndex = coalitions.findIndex((c) => c.id === trendCoalitionId);
 
   const partyById = new Map(parties.map((p) => [p.id, p]));
   const sortedParties = [...parties].sort((a, b) => a.order - b.order);
@@ -234,6 +256,10 @@ export function CoalitionBuilder({
                     <span className="coalition-card-stat-label">Úst. (90)</span>
                   </div>
                 </div>
+                <div className="coalition-card-trend">
+                  <span className="coalition-card-stat-label">Vývoj</span>
+                  {trendButton(coalition, i)}
+                </div>
               </li>
             );
           })}
@@ -245,6 +271,7 @@ export function CoalitionBuilder({
             <tr>
               <th className="coalition-th coalition-th--drag" />
               <th className="coalition-th coalition-th--name">Koalícia</th>
+              <th className="coalition-th coalition-th--trend">Vývoj</th>
               <th className="coalition-th coalition-th--seats">Mandáty</th>
               <th className="coalition-th coalition-th--majority">Väčšina (76)</th>
               <th className="coalition-th coalition-th--majority">Úst. väčšina (90)</th>
@@ -287,6 +314,7 @@ export function CoalitionBuilder({
                       onAddParties={onAddParties}
                     />
                   </td>
+                  <td className="coalition-td coalition-td--trend">{trendButton(coalition, i)}</td>
                   <td className="coalition-td coalition-td--seats">
                     {seats !== null ? (
                       <strong>{seats}</strong>
@@ -316,6 +344,23 @@ export function CoalitionBuilder({
             })}
           </tbody>
         </table>
+      )}
+
+      {trendIndex >= 0 && (
+        <CoalitionTrendModal
+          title={
+            <PartyChips
+              coalition={coalitions[trendIndex]!}
+              result={coalitionResults[trendIndex] ?? null}
+              partyById={partyById}
+              rules={rules}
+            />
+          }
+          trend={coalitionTrends[trendIndex] ?? { polls: [], months: [] }}
+          majority={majority}
+          constitutional={constitutional}
+          onClose={() => setTrendCoalitionId(null)}
+        />
       )}
 
       {isAdding && (
