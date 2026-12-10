@@ -1475,6 +1475,96 @@ input[type="range"]::-moz-range-thumb {
   margin: 0 0.1rem;
 }
 
+/* Coalition seat trend (sparkline + modal) */
+.coalition-th--trend {
+  text-align: center;
+}
+.coalition-td--trend {
+  text-align: center;
+  white-space: nowrap;
+}
+.coalition-sparkline-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.15rem 0.3rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  background: none;
+  cursor: pointer;
+  color: var(--text-muted);
+  transition: background 0.15s, border-color 0.15s;
+}
+.coalition-sparkline-btn:hover {
+  background: var(--surface-2);
+  border-color: var(--border);
+  color: var(--text);
+}
+.coalition-sparkline-btn:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+.coalition-sparkline {
+  display: block;
+  overflow: visible;
+}
+.coalition-sparkline--empty {
+  color: var(--text-subtle);
+  display: inline-block;
+  min-width: 112px;
+}
+.coalition-sparkline-line {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.coalition-sparkline-majority {
+  stroke: var(--majority-line);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+  opacity: 0.6;
+}
+.coalition-sparkline-dot--yes {
+  fill: var(--positive);
+}
+.coalition-sparkline-dot--no {
+  fill: var(--negative);
+}
+.coalition-card-trend {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+  padding: 0.3rem 0.25rem 0.3rem 0.6rem;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+}
+.coalition-card-trend .coalition-sparkline-btn {
+  flex: 1;
+  justify-content: flex-end;
+}
+.coalition-trend-modal {
+  max-width: 760px;
+}
+.coalition-trend-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.9rem;
+}
+.coalition-trend-modal-header .modal-title {
+  margin-bottom: 0.35rem;
+}
+.coalition-trend-modal-hint {
+  margin: 0.6rem 0 0;
+  font-size: 0.78rem;
+  color: var(--text-subtle);
+}
+
 /* Coalition cards (mobile layout) */
 .coalition-card-list {
   list-style: none;

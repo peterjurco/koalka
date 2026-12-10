@@ -1,6 +1,7 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { allocateSeats } from '../../core/allocation/index.ts';
 import { buildCoalition } from '../../core/coalition/coalitionBuilder.ts';
+import { computeCoalitionTrend } from '../../core/coalition/coalitionTrend.ts';
 import { makeThresholdFn } from '../../core/coalition/electoralLists.ts';
 import type { CoalitionResult } from '../../core/coalition/types.ts';
 import type { PartyId } from '../../data/types.ts';
@@ -55,6 +56,15 @@ export function CoalitionPage() {
       coalitions: savedCoalitions,
     });
   }, [electionId, selectedPollId, savedCoalitions, polls]);
+
+  // Trend over every poll of the election, independent of the selected poll and of edits.
+  const coalitionTrends = useMemo(() => {
+    if (!config) return [];
+    const threshold = makeThresholdFn(config.parties, config.rules);
+    return savedCoalitions.map((c) =>
+      computeCoalitionTrend(polls, c.partyIds, config.rules.totalSeats, threshold, config.parties),
+    );
+  }, [polls, savedCoalitions, config]);
 
   if (!config) return null;
 
@@ -131,6 +141,7 @@ export function CoalitionPage() {
       <CoalitionBuilder
         coalitions={savedCoalitions}
         coalitionResults={coalitionResults}
+        coalitionTrends={coalitionTrends}
         parties={config.parties}
         rules={config.rules}
         onAdd={(coalition) => setSavedCoalitions((prev) => [...prev, coalition])}
