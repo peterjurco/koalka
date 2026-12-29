@@ -23,6 +23,12 @@ describe('resolvePartySlug', () => {
     expect(resolvePartySlug('Právo na pravdu (PRAVDA)')).toBe('pravo_na_pravdu');
   });
 
+  it('resolves joint-list labels used by agencies in December 2026', () => {
+    expect(resolvePartySlug('Koalícia Progresívne Slovensko a Demokrati')).toBe('ps_demokrati');
+    expect(resolvePartySlug('Koalícia PS a Demokratov')).toBe('ps_demokrati');
+    expect(resolvePartySlug('SME RODINA a Sulíkovci')).toBe('sme_rodina');
+  });
+
   it('returns null for a genuinely unknown party', () => {
     expect(resolvePartySlug('Strana nezmyslov 2026')).toBeNull();
   });
