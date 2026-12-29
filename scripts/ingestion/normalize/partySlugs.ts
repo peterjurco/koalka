@@ -146,7 +146,14 @@ add(
   "Kotlebovci - ĽSNS",
   "Kotlebovci - Ľudová strana Naše",
 );
-add("sme_rodina", "sme rodina", "SR", "Sme Rodina", "SME RODINA");
+add(
+  "sme_rodina",
+  "sme rodina",
+  "SR",
+  "Sme Rodina",
+  "SME RODINA",
+  "SME RODINA a Sulíkovci", // AKO, NMS Dec 2026
+);
 add("demokrati", "Demokrati", "DEM");
 // Joint electoral list announced 15 Nov 2026. Labels vary by agency/outlet.
 add(
@@ -163,6 +170,8 @@ add(
   "Progresívne Slovensko / Demokrati",
   "Koalícia PS a Demokrati",
   "Koalícia Progresívne Slovensko + Demokrati", // Focus, Nov 2026
+  "Koalícia Progresívne Slovensko a Demokrati", // AKO, Dec 2026
+  "Koalícia PS a Demokratov",
   "PS+D",
 );
 add(
